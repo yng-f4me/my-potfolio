@@ -1,0 +1,16 @@
+##LAYOUT TECHNIQUES IN HTML
+
+/DIV ELEMENT
+-a div is used for layouting in html
+-a div indicates a potion / section inside tyhe canvas screen
+<div>
+content
+</div>
+
+###CSS GRID
+-Grid system allows us to span columns according to the sectors in our design
+-a blank screen has 12 columns
+
+
+
+
